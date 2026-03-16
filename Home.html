@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<!-- saved from url=(0119)file:///C:/Users/Alfero/OneDrive/Documents/Hasil%20Ai/Alfero%20Sa'dan%20(13)/Kuliah/PORTO/PROJECT_PORTOFOLIO/index.html -->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+
+<title>Home</title>
+
+<link rel="stylesheet" href="./Home_files/style.css">
+
+<style>
+
+body{
+overflow:hidden;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+video{
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+object-fit:cover;
+z-index:-1;
+}
+
+/* TEXT */
+
+#heroText{
+
+font-size:80px;
+text-align:center;
+cursor:pointer;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<video autoplay="" muted="" loop="">
+
+<source src="BG PORT.mp4" type="video/mp4">
+
+</video>
+
+<h1 id="heroText" onclick="location.href=&#39;about.html&#39;">مرحبًا، أنا ألفيرو</h1>
+
+<script>
+
+/* ANIMASI PERGANTIAN BAHASA (LEBIH CEPAT) */
+
+const text=document.getElementById("heroText")
+
+const words=[
+
+"Hi, I'm Alfero",
+"こんにちは、アルフェロです",
+"안녕하세요, 저는 알페로입니다",
+"مرحبًا، أنا ألفيرو",
+"Olá, eu sou Alfero"
+
+]
+
+let index=0
+
+setInterval(()=>{
+
+index++
+
+if(index>=words.length){
+index=0
+}
+
+text.innerText=words[index]
+
+},300)
+
+</script>
+
+
+</body></html>

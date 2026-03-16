@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<meta charset="UTF-8">
+<title>About</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">Alfero</div>
+
+<nav>
+
+<a href="index.html" class="page-transition">Home</a>
+<a href="about.html" class="page-transition">About Me</a>
+<a href="work.html" class="page-transition">Work</a>
+<a href="kontak.html" class="page-transition">Kontak</a>
+
+
+</nav>
+
+</header>
+
+<div class="container">
+
+<p class="about-text">
+Halo, saya Alfero. Saya tertarik pada dunia teknologi
+khususnya pengembangan website modern.
+</p>
+
+<p class="about-text">
+Saya senang membuat proyek digital kreatif
+dan terus mempelajari teknologi baru.
+</p>
+
+</div>
+
+<script>
+document.querySelectorAll(".page-link").forEach(link => {
+  link.addEventListener("click", function(e) {
+    e.preventDefault();
+    const url = this.href;
+
+    document.body.classList.add("fade-out");
+
+    setTimeout(function(){
+      window.location = url;
+    },400);
+  });
+});
+</script>
+
+</body>
+
+<footer>
+©2026. alfrosdan_
+</footer>
+</html>
